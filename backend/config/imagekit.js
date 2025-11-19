@@ -1,3 +1,5 @@
+console.log("PUBLIC KEY FROM ENV:", process.env.IMAGEKIT_PUBLIC_KEY);
+
 import ImageKit from 'imagekit';
 import dotenv from 'dotenv';
 

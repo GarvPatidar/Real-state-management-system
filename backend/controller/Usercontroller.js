@@ -1,9 +1,12 @@
+import dotenv from "dotenv";
+dotenv.config();  
+
 import express from "express";
 import { Router } from "express";
 import bcrypt from "bcryptjs";
 import jwt from "jsonwebtoken";
 import nodemailer from "nodemailer";
-import dotenv from "dotenv";
+// import dotenv from "dotenv";
 import validator from "validator";
 import crypto from "crypto";
 import userModel from "../models/Usermodel.js";
@@ -19,7 +22,7 @@ const createtoken = (id) => {
   });
 };
 
-dotenv.config();
+// dotenv.config();
 
 const login = async (req, res) => {
   try {
